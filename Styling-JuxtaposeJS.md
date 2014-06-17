@@ -6,4 +6,4 @@ You can change how JuxtaposeJS appears in the browser by overriding the CSS rule
 * `jx-image`
 * `jx-credit`
 
-You can see the default styles in the [juxtapose.css](https://github.com/duner/juxtapose/blob/master/juxtapose/juxtapose.css) file.
+You can see the default styles in the [juxtapose.css](https://github.com/NUKnightLab/juxtapose/blob/master/juxtapose/juxtapose.css) file.
