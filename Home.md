@@ -1,1 +1,1 @@
-Welcome to the BeforeAfterImageSlider wiki!
+Welcome to the JuxtaposeJS wiki!
